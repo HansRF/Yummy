@@ -1654,3 +1654,197 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+
+/*--------------------------------------------------------------
+# Page Polish
+--------------------------------------------------------------*/
+.header {
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 24px rgba(33, 37, 41, 0.07);
+  backdrop-filter: blur(10px);
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(206, 18, 18, 0.08), transparent 28%),
+    var(--background-color);
+}
+
+.hero .hero-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .hero-img img {
+  max-height: 520px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 30px rgba(33, 37, 41, 0.14));
+}
+
+.navmenu a {
+  font-weight: 600;
+}
+
+.menu .nav-tabs {
+  border: 0;
+  gap: 10px;
+}
+
+.menu .nav-tabs .nav-link {
+  min-width: 150px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 999px;
+  background: var(--surface-color);
+  transition: 0.3s;
+}
+
+.menu .nav-tabs .nav-link.active {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.menu .tab-content .row {
+  row-gap: 24px !important;
+}
+
+.menu .tab-content .menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  border-radius: 16px;
+  background: var(--surface-color);
+  box-shadow: 0 12px 30px rgba(33, 37, 41, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu .tab-content .menu-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(33, 37, 41, 0.12);
+}
+
+.menu .tab-content .menu-item .menu-img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  padding: 0 12px;
+}
+
+.menu .tab-content .menu-item .ingredients {
+  max-width: 360px;
+  min-height: 78px;
+  line-height: 1.7;
+}
+
+.menu .tab-content .menu-item .price {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+.chefs .team-member {
+  height: 100%;
+  border-radius: 16px;
+}
+
+.chefs .team-member .member-img {
+  height: 320px;
+  background: #f5f5f5;
+}
+
+.chefs .team-member .member-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chefs .team-member:hover {
+  transform: translateY(-6px);
+}
+
+.chefs .team-member .member-info {
+  padding: 24px 22px;
+}
+
+.contact .mb-5 img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  box-shadow: 0 12px 30px rgba(33, 37, 41, 0.08);
+}
+
+.contact .info-item {
+  height: 100%;
+  border-radius: 12px;
+}
+
+.footer {
+  margin-top: 0;
+}
+
+@media (max-width: 991px) {
+  .hero {
+    min-height: auto;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero .hero-img {
+    margin-top: 20px;
+  }
+
+  .chefs .team-member .member-img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 575px) {
+  section,
+  .section {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    padding-bottom: 36px;
+  }
+
+  .section-title p {
+    font-size: 38px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero .hero-img img {
+    max-height: 360px;
+  }
+
+  .menu .nav-tabs {
+    flex-wrap: nowrap;
+  }
+
+  .menu .nav-tabs .nav-link {
+    min-width: 96px;
+  }
+
+  .menu .nav-tabs .nav-link h4 {
+    font-size: 18px;
+  }
+
+  .menu .tab-content .menu-item .menu-img {
+    height: 210px;
+  }
+
+  .contact .info-item {
+    padding: 18px;
+  }
+}
