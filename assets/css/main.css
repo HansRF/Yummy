@@ -19,37 +19,37 @@
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
 :root { 
-  --background-color: #ffffff; /* Background color for the entire website, including individual sections */
-  --default-color: #212529; /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #37373f; /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #ce1212; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
-  --surface-color: #ffffff; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
-  --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+  --background-color: #fffaf5;
+  --default-color: #4c1d95;
+  --heading-color: #5b21b6;
+  --accent-color: #f97316;
+  --surface-color: #fff7ed;
+  --contrast-color: #fffaf5;
 }
 
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
-  --nav-color: #7f7f90;  /* The default color of the main navmenu links */
-  --nav-hover-color: #ce1212; /* Applied to main navmenu links when they are hovered over or active */
-  --nav-mobile-background-color: #ffffff; /* Used as the background color for mobile navigation menu */
-  --nav-dropdown-background-color: #ffffff; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
-  --nav-dropdown-color: #7f7f90; /* Used for navigation links of the dropdown items in the navigation menu. */
-  --nav-dropdown-hover-color: #ce1212; /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
+  --nav-color: #6d28d9;
+  --nav-hover-color: #f97316;
+  --nav-mobile-background-color: #fffaf5;
+  --nav-dropdown-background-color: #fff7ed;
+  --nav-dropdown-color: #6d28d9;
+  --nav-dropdown-hover-color: #f97316;
 }
 
 /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
 
 .light-background {
-  --background-color: #f2f2f2;
-  --surface-color: #ffffff;
+  --background-color: #fff7ed;
+  --surface-color: #fffaf5;
 }
 
 .dark-background {
-  --background-color: #1f1f24;
-  --default-color: #ffffff;
-  --heading-color: #ffffff;
-  --surface-color: #37373f;
-  --contrast-color: #ffffff;
+  --background-color: #4c1d95;
+  --default-color: #fff7ed;
+  --heading-color: #fffaf5;
+  --surface-color: #6d28d9;
+  --contrast-color: #fffaf5;
 }
 
 /* Smooth scroll */
@@ -1719,4 +1719,116 @@ section,
 --------------------------------------------------------------*/
 .starter-section {
   /* Add your styles here */
+}
+
+/*--------------------------------------------------------------
+# Global Purple & Orange Theme
+--------------------------------------------------------------*/
+body,
+.header,
+.footer,
+.navmenu,
+.navmenu .dropdown ul {
+  background-color: var(--background-color);
+}
+
+.header {
+  border-bottom: 1px solid rgba(109, 40, 217, 0.10);
+}
+
+.scrolled .header {
+  box-shadow: 0 10px 30px rgba(76, 29, 149, 0.12);
+}
+
+.header .btn-getstarted,
+.header .btn-getstarted:focus,
+.hero .btn-get-started,
+.contact .php-email-form button[type=submit] {
+  background: linear-gradient(135deg, #6d28d9, #f97316);
+  color: #fffaf5;
+}
+
+.header .btn-getstarted:hover,
+.header .btn-getstarted:focus:hover,
+.hero .btn-get-started:hover,
+.contact .php-email-form button[type=submit]:hover {
+  background: linear-gradient(135deg, #4c1d95, #ea580c);
+  color: #fffaf5;
+}
+
+.section-title h2,
+.menu .tab-content .tab-header h3,
+.menu .tab-content .menu-item .price,
+.footer .icon {
+  color: #6d28d9;
+}
+
+.section-title p,
+.hero h1,
+.menu .tab-content .menu-item h4,
+.footer h4 {
+  color: #5b21b6;
+}
+
+.section-title p .description-title,
+a,
+.navmenu a:hover,
+.navmenu .active,
+.navmenu .active:focus,
+.hero .btn-watch-video i,
+.hero .btn-watch-video:hover,
+.menu .nav-link:hover,
+.menu .nav-link.active,
+.footer .social-links a:hover {
+  color: #f97316;
+}
+
+.menu .nav-link,
+.menu .nav-link.active,
+.contact .info-item,
+.contact .php-email-form,
+.footer .social-links a,
+.footer .copyright {
+  border-color: rgba(109, 40, 217, 0.18);
+}
+
+.menu .nav-link,
+.contact .info-item,
+.contact .php-email-form {
+  background: #fff7ed;
+  border-radius: 12px;
+}
+
+.footer.dark-background {
+  background:
+    linear-gradient(135deg, rgba(76, 29, 149, 0.98), rgba(109, 40, 217, 0.92)),
+    #6d28d9;
+  color: #fff7ed;
+}
+
+.footer.dark-background h4,
+.footer.dark-background a,
+.footer.dark-background p,
+.footer.dark-background .credits,
+.footer.dark-background .copyright p {
+  color: #fff7ed;
+}
+
+.footer.dark-background .icon,
+.footer.dark-background .social-links a:hover {
+  color: #fdba74;
+}
+
+.footer.dark-background .social-links a {
+  border-color: rgba(255, 237, 213, 0.35);
+}
+
+.navmenu a,
+.navmenu .dropdown ul a,
+.menu .nav-link h4,
+.menu .tab-content .tab-header p,
+.menu .tab-content .menu-item .ingredients,
+.hero p,
+.contact .info-item p {
+  color: #6d28d9;
 }
