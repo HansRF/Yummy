@@ -1338,21 +1338,49 @@ section,
 /*--------------------------------------------------------------
 # Chefs Section
 --------------------------------------------------------------*/
+.chefs {
+  --owner-purple: #6d28d9;
+  --owner-purple-dark: #4c1d95;
+  --owner-orange: #f97316;
+  --owner-orange-light: #ffedd5;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(109, 40, 217, 0.12), transparent 24rem),
+    radial-gradient(circle at 92% 88%, rgba(249, 115, 22, 0.12), transparent 22rem),
+    #fbfafc;
+}
+
+.chefs .section-title h2 {
+  color: var(--owner-purple);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.chefs .section-title p .description-title {
+  color: var(--owner-orange);
+}
+
 .chefs .team-member {
   background-color: var(--surface-color);
   width: 100%;
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
-  box-shadow: 0 18px 50px rgba(33, 37, 41, 0.08);
+  border: 1px solid rgba(109, 40, 217, 0.10);
+  box-shadow: 0 18px 50px rgba(76, 29, 149, 0.10);
   overflow: hidden;
   text-align: center;
   border-radius: 18px;
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
+.chefs .team-member::before {
+  content: "";
+  display: block;
+  height: 5px;
+  background: linear-gradient(90deg, var(--owner-purple), var(--owner-orange));
+}
+
 .chefs .team-member .member-img {
   position: relative;
   overflow: hidden;
-  background: color-mix(in srgb, var(--background-color), transparent 20%);
+  background: linear-gradient(145deg, #f5f3ff, var(--owner-orange-light));
 }
 
 .chefs .team-member .member-img:after {
@@ -1377,15 +1405,15 @@ section,
   gap: 8px;
   opacity: 1;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 10px 30px rgba(33, 37, 41, 0.12);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 10px 30px rgba(76, 29, 149, 0.16);
   backdrop-filter: blur(8px);
   z-index: 2;
 }
 
 .chefs .team-member .social a {
   transition: color 0.3s;
-  color: color-mix(in srgb, var(--default-color), transparent 50%);
+  color: var(--owner-purple);
   width: 40px;
   height: 40px;
   display: inline-flex;
@@ -1399,7 +1427,7 @@ section,
 
 .chefs .team-member .social a:hover {
   color: var(--contrast-color);
-  background: var(--accent-color);
+  background: linear-gradient(135deg, var(--owner-purple), var(--owner-orange));
 }
 
 .chefs .team-member .social i {
@@ -1415,6 +1443,7 @@ section,
   margin-bottom: 6px;
   font-size: 20px;
   font-family: var(--default-font);
+  color: var(--owner-purple-dark);
 }
 
 .chefs .team-member .member-info span {
@@ -1423,7 +1452,7 @@ section,
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--accent-color);
+  color: var(--owner-orange);
 }
 
 .chefs .team-member .member-info p {
@@ -1435,7 +1464,8 @@ section,
 
 .chefs .team-member:hover {
   transform: translateY(-8px);
-  box-shadow: 0 24px 60px rgba(33, 37, 41, 0.14);
+  border-color: rgba(249, 115, 22, 0.28);
+  box-shadow: 0 24px 60px rgba(76, 29, 149, 0.18);
 }
 
 .chefs .team-member:hover .member-img img {
